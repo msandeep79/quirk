@@ -10,7 +10,6 @@ npm-debug.*
 app.ipa
 app.apk
 *.log
-.env
 
 # Created by https://www.gitignore.io/api/reactnative
 # Edit at https://www.gitignore.io/?templates=reactnative
@@ -115,8 +114,6 @@ typings/
 .yarn-integrity
 
 # dotenv environment variables file
-.env
-.env.test
 
 # parcel-bundler cache (https://parceljs.org/)
 .cache
@@ -311,3 +308,4 @@ Pods/
 Podfile.lock
 *.ipa
 *.bak
+config.bat
